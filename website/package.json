@@ -36,7 +36,7 @@
     "@iconify-prerendered/vue-mdi": "0.28.1737398331",
     "@octokit/rest": "22.0.1",
     "@octokit/types": "18.0.0",
-    "@tanstack/vue-query": "5.108.11",
+    "@tanstack/vue-query": "5.109.0",
     "@vueuse/core": "15.1.0",
     "axios": "1.23.0",
     "element-plus": "2.14.10",
